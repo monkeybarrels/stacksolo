@@ -276,6 +276,12 @@
       "weekly": 13,
       "monthly": 66,
       "total": 2655
+    },
+    {
+      "date": "2026-12-07",
+      "weekly": 60,
+      "monthly": 111,
+      "total": 2715
     }
   ]
 }
